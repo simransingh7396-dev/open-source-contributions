@@ -9,13 +9,13 @@ A public log of my open source contributions, updated automatically every few ho
 <!-- PR-TABLE-START -->
 ### meshery
 
-3 pull requests, 1 merged.
+3 pull requests, 2 merged.
 
 | Repo | Title | Status | Opened |
 | --- | --- | --- | --- |
 | [meshery.io](https://github.com/meshery/meshery.io) | [\[Blog\] Fix 404s on legacy post URLs with a trailing slash](https://github.com/meshery/meshery.io/pull/3176) | Merged | 2026-11-10 |
+| [meshery.io](https://github.com/meshery/meshery.io) | [\[Blog\] Fix duplicate announcements category archive](https://github.com/meshery/meshery.io/pull/3148) | Merged | 2026-11-04 |
 | [meshery.io](https://github.com/meshery/meshery.io) | [\[Blog\] Fix blog pagination stopping at page 5](https://github.com/meshery/meshery.io/pull/3155) | Open | 2026-11-06 |
-| [meshery.io](https://github.com/meshery/meshery.io) | [\[Blog\] Fix duplicate announcements category archive](https://github.com/meshery/meshery.io/pull/3148) | Open | 2026-11-04 |
 
 ### meshery-extensions
 
