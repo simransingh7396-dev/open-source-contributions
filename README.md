@@ -43,11 +43,11 @@ A public log of my open source contributions, updated automatically every few ho
 
 ### sugarlabs
 
-3 pull requests, 2 merged.
+3 pull requests, 3 merged.
 
 | Repo | Title | Status | Opened |
 | --- | --- | --- | --- |
+| [musicblocks](https://github.com/sugarlabs/musicblocks) | [fix(noise): keep a sample loaded from a URL (Related to #10319)](https://github.com/sugarlabs/musicblocks/pull/10320) | Merged | 2026-11-09 |
 | [musicblocks](https://github.com/sugarlabs/musicblocks) | [fix(musicutils): point drum and noise icon fallbacks at real files](https://github.com/sugarlabs/musicblocks/pull/10150) | Merged | 2026-11-04 |
 | [musicblocks](https://github.com/sugarlabs/musicblocks) | [docs: repair broken image paths in the Portuguese guide](https://github.com/sugarlabs/musicblocks/pull/10014) | Merged | 2026-10-31 |
-| [musicblocks](https://github.com/sugarlabs/musicblocks) | [fix(noise): keep a sample loaded from a URL (Related to #10319)](https://github.com/sugarlabs/musicblocks/pull/10320) | Open | 2026-11-09 |
 <!-- PR-TABLE-END -->
